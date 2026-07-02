@@ -1,0 +1,144 @@
+/*-------------------------------------------
+Skill
+-------------------------------------------*/
+#skill .skill-area {
+    width: 100%;
+    text-align: center;
+}
+
+#skill .skill-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: 0 auto;
+}
+
+#skill .skill-content li {
+    width: 50%;
+    height: 100%;
+    margin-bottom: 50px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+#skill .skill-content li .skill-text {
+    width: auto;
+    height: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+    color: #333;
+    display: block;
+    text-align: left;
+}
+
+#skill .skill-text h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #333;
+    border-left: solid 5px #777;
+    padding-left: 15px;
+}
+
+#skill .skill-text p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #333
+}
+
+#skill .social-links {
+    margin-bottom: 20px;
+}
+
+#skill .social-links .social-icon {
+    font-size: 32px;
+    color: #333;
+}
+
+/*-------------------------------------------
+Project
+-------------------------------------------*/
+.project-list {
+    margin-bottom: 80px;
+}
+
+.project-list .post-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 20px;
+    margin-bottom: 40px;
+}
+
+.project-list .post-list li .img {
+    margin-bottom: 10px;
+}
+
+.project-list .post-list li .img img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: solid 2px #777;
+    border-radius: 30px;
+}
+
+.project-list .post-list li .title {
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.youtube {
+    margin-bottom: 100px;
+}
+.youtube iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+.youtube p {
+    font-size: 24px;
+}
+/*-----------------------------------------------
+スマートフォン
+-----------------------------------------------*/
+@media screen and (max-width: 767px) {
+
+    /*-------------------------------------------
+    Skill
+    -------------------------------------------*/
+    #skill .skill-content {
+        flex-direction: column;
+    }
+
+    #skill .skill-content li {
+        width: 100%;
+        height: auto;
+        padding-left: 25%;
+        margin-bottom: 30px;
+        display: block;
+    }
+
+    #skill .skill-text h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    #skill .skill-text p {
+        font-size: 16px;
+    }
+    /*-------------------------------------------
+    Project
+    -------------------------------------------*/
+    .project-list .post-list {
+        gap: 24px;
+    }
+
+    .project-list .post-list li .img img {
+        border-radius: 20px;
+    }
+
+    .project-list .post-list li .title {
+        font-size: 18px;
+    }
+}

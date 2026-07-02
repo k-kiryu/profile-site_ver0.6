@@ -1,0 +1,185 @@
+/*-------------------------------------------
+Hobby
+-------------------------------------------*/
+#hobby {
+    margin-bottom: 80px;
+}
+#hobby .hobby-item {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 80px;
+}
+#hobby .hobby-item li {
+    width: 30%;
+    max-width: 250px;
+    margin-right: 5%;
+}
+#hobby .hobby-item li:last-child {
+    margin-right: 0;
+}
+#hobby .hobby-item li .hobby-icon {
+    color: #555;
+    font-size: 128px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#hobby .hobby-item li .title {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-align: center;
+    border-left: solid 5px #777;
+}
+#hobby .hobby-item p {
+    font-size: 20px;
+}
+#hobby .rank-container {
+    width: 100%;
+    color: #333;
+}
+#hobby .rank-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    padding: 0 55px;
+}
+#hobby .rank-title:before, .rank-title:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    display: inline-block;
+    width: 45px;
+    height: 1px;
+    background-color: black;
+}
+#hobby .rank-title:before {
+    left:15%;
+}
+#hobby .rank-title:after {
+    right: 15%;
+}
+#hobby .rank-container p {
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 50px;
+}
+#hobby .rank-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+}
+#hobby .rank-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+#hobby .rank-img, .rank-text {
+    width: 50%;
+    box-sizing: border-box;
+}
+#hobby .rank-img {
+    display: flex;
+    justify-content: center;
+}
+#hobby .rank-img img {
+    width: 80%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 8px;
+}
+#hobby .rank-text {
+    padding: 0 40px;
+}
+#hobby .rank-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+#hobby .rank-text p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+}
+#hobby .rank-text .rating {
+    margin-bottom: 12px;
+}
+#hobby .rank-text .rating i {
+    color: #FFCC33;
+    font-size: 16px;
+}
+#hobby .rank-text .rating span {
+    font-size: 18px;
+}
+/*-----------------------------------------------
+スマートフォン
+-----------------------------------------------*/
+@media screen and (max-width: 767px) {
+    /*-------------------------------------------
+    Hobby
+    -------------------------------------------*/
+    #hobby {
+        margin-bottom: 40px;
+    }
+    #hobby .hobby-item {
+        flex-direction: column;
+        align-items: center;
+    }
+    #hobby .hobby-item li {
+        width: 100%;
+        margin: 0 0 20px;
+    }
+    #hobby .hobby-item li .hobby-icon {
+        font-size: 85px;
+    }
+    #hobby .hobby-item li .title{
+        font-size: 24px;
+    }
+    #hobby .hobby-item li:last-child {
+        margin-bottom: 0;
+    }
+    #hobby .hobby-item p {
+        font-size: 16px;
+    }
+    #hobby .rank-title {
+        font-size: 16px;
+    }
+    #hobby .rank-title:before {
+        left:0%;
+    }
+    #hobby .rank-title:after {
+        right: 0%;
+    }
+    #hobby .rank-item {
+        flex-direction: column; 
+        margin-bottom: 60px;
+    }
+    #hobby .rank-item:nth-child(even) {
+        flex-direction: column; 
+        margin-bottom: 60px;
+    }
+    #hobby .rank-img, .rank-text {
+        width: 100%;
+    }
+    #hobby .rank-img {
+        margin-bottom: 20px;
+    }
+    #hobby .rank-img img {
+        width: 100%;
+    }
+    #hobby .rank-text {
+        padding: 0 10px;
+        text-align: center;
+    }
+    #hobby .rank-text h3 {
+        font-size: 20px;
+    }
+    #hobby .rank-text p {
+        font-size: 16px;
+    }
+    #hobby .rank-text .rating i {
+    font-size: 12px;
+    }
+    #hobby .rank-text .rating span {
+    font-size: 14px;
+}
+}
